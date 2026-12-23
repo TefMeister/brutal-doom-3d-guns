@@ -1,5 +1,11 @@
 # Brutal Doom: 3D weapons (work in progress)
 
+> ### ⏸️ Paused (2026-11-04)
+>
+> **Paused for now**, so that a few other games get all the time.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 New 3D gun models, with Doomguy's armoured gloves, for **Brutal Doom** (v22 test 6) in **Doom** and
 **Doom II**, built in Blender from scratch and lit so they catch the light. The long-term aim is to hold
 them in **VR** (GZDoom VR), the way our [Ashes 2063 weapons](https://github.com/TefMeister/ashes-2063-weapons)
